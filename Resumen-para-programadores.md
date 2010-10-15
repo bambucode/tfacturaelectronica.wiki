@@ -11,9 +11,9 @@ Esta factura electronica, un comprobante fiscal digital, "CFD" (de ahora en dela
 # ¿Cuales son los pasos para generar la factura electrónica?
 Previamente de contar, como emisor de la factura electrónica con todos los requisitos para poder emitirlas, a nivel técnico los pasos para generar la factura electrónica son los siguientes:
 
-1 Convertir a su lenguaje de programación usado las estructuras definidas por el XSD del CFD en la version a usar, ya sea la 2.0 o 3.0.
-2 Ya con estas estructuras definidas en su lenguaje de programación, es necesario "crear" o llenar el elemento "Comprobante" del documento XML con los datos de su factura asegurandose de seguir todas las reglas semánticas propias del XML y de los elementos y atributos para dicho XML definidos por el SAT (detallados en el Anexo 20).
-3 Ya que se haya terminado el XML, el cual tiene los elementos "sello" y "certificado" vacios se procede a generar la "Cadena Original", ya sea manualmente y siguiendo las reglas del Anexo 20 o bien transformando el XML usando los archivos XSLT de transformacion proveidos por el SAT.
+1. Convertir a su lenguaje de programación usado las estructuras definidas por el XSD del CFD en la version a usar, ya sea la 2.0 o 3.0.
+2. Ya con estas estructuras definidas en su lenguaje de programación, es necesario "crear" o llenar el elemento "Comprobante" del documento XML con los datos de su factura asegurandose de seguir todas las reglas semánticas propias del XML y de los elementos y atributos para dicho XML definidos por el SAT (detallados en el Anexo 20).
+3. Ya que se haya terminado el XML, el cual tiene los elementos "sello" y "certificado" vacios se procede a generar la "Cadena Original", ya sea manualmente y siguiendo las reglas del Anexo 20 o bien transformando el XML usando los archivos XSLT de transformacion proveidos por el SAT.
 4. Una vez que se tiene la Cadena Original, se "sella" la factura, calculando este valor a través de un algoritmo de encripción MD5 (durante 2010) y SHA1 a partir del 2011.
 5. Ya que se tenga calculado el "sello" se asigna al elemento del mismo nombre del tag "Comprobante" y se guarda el XML final como la factura
 6. Listo el archivo XML generado se guarda y esta es la factura electrónica.
