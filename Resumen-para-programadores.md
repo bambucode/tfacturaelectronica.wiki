@@ -8,14 +8,14 @@ Basicamente es un documento XML, el cual representa dentro de su contenido, a un
 
 Esta factura electronica, un comprobante fiscal digital, "CFD" (de ahora en delante), se puede enviar al cliente (receptor) en dicho formato XML, y opcionalmente en una representación impresa de la misma, aunque con solo enviar el archivo XML correcto de la factura se habrá cumplido con la obligación ante el SAT.
 
+# ¿Cuales son los pasos para generar la factura electrónica?
+Previamente de contar, como emisor de la factura electrónica con todos los requisitos para poder emitirlas, a nivel técnico los pasos para generar la factura electrónica son los siguientes:
+* A
+
 # Factura Electronica (clase TFacturaElectronica)
 Esta es la clase principal que representa, valga la reduncancia una factura electronica, que a su vez es un Comprobante Fiscal Digital. Como cualquier factura normal de papel, tiene propiedades y metodos comunes como lo son: Cliente, Emisor, Articulos o Conceptos, Total, Impuestos, etc.
 
 Estos metodos y propiedades son definidos oficialmente en el [[XSD|http://es.wikipedia.org/wiki/XML_Schema]] definido por el SAT en la liga de la version 2.0. Esto lo hace el SAT para que se pueda evolucionar el formato de la factura digital para extenderlo, por ello incluso ya ha implementado la version 3.0 del mismo la cual extiende a la version CFD v2.0 y que entrará en vigor a partir del 1 de Enero del 2011 para contribuyentes que pasen a usar factura electrónica a partir de dicha fecha.
-
-# ¿Cuales son los pasos para generar la factura electrónica?
-El pseudo-código para generar la factura electrónica sería el siguiente:
-* A
 
 ## Glosario de terminos
 * XML
