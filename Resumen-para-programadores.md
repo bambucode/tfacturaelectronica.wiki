@@ -27,4 +27,5 @@ Estos metodos y propiedades son definidos oficialmente en el [[XSD|http://es.wik
 ## Ligas de interes
 * Anexo 20 de la Miscelanea Fiscal - http://www.sat.gob.mx/sitio_internet/e_sat/comprobantes_fiscales/15_6534.html
 * XSLT And Delphi - http://www.drbob42.com/examines/examin50.htm
+* Validadores de factura electronica del SAT - http://www.sat.gob.mx/sitio_internet/e_sat/comprobantes_fiscales/15_15565.html
  
