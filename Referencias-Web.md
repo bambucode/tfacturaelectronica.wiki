@@ -6,3 +6,4 @@
 
 **Otras paginas de interes:**
 - http://www.lacorona.com.mx/fortiz/sat/
+- http://www.clubdelphi.com/foros/showthread.php?t=66807
