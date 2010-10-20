@@ -12,3 +12,6 @@ El procedimiento para generar el sello digital consiste en lo siguiente:
 4. Al resultado convertirlo a una cadena imprimible (usando [[base64|http://es.wikipedia.org/wiki/Base64]]).
 
 El resultado en formato "base64" es el "Sello Digital".
+
+# Referencias:
+* [[Preguntas frecuentes del SAT referentes a la operación|http://www.sat.gob.mx/sitio_internet/e_sat/comprobantes_fiscales/15_16004.html]]
