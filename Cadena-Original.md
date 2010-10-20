@@ -12,3 +12,4 @@ Ejemplo de "Cadena Original":
 JARDINES DEL VALLE|NUEVO LEÓN|MEXICO|95465|1.00|SERVICIO|01|
 ASESORIA FISCAL Y ADMINISTRATIVA|2000.00|IVA|16.00|320.00||
 ```
+Fuente del ejemplo: http://www.sat.gob.mx/sitio_internet/e_sat/comprobantes_fiscales/15_6522.html
