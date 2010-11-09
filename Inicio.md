@@ -1,1 +1,0 @@
-Este Wiki tiene como proposito almacenar toda la "documentacion" respecto a este proyecto como ligas de interes, ligas de hacienda referentes a la facturacion electronica, etc. 
