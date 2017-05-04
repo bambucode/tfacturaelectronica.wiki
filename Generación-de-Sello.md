@@ -26,3 +26,16 @@ Para ello podemos corroborar que la digestión es correcta usando el [Certificad
 
 Aqui debemos corroborar que la salida de nuestro algoritmo de digestión sea el mismo que el contenido en el archivo `resultado.txt` generado por OpenSSL.
 
+### 3. Verificar que la Cadena Original esté en UTF8
+Es importante señalar que la codificación de la Cadena Original debe estar en UTF8, para ello debes de manejar el tipo `RawByteString` en versiones recientes de Delphi y `UTF8String` en versiones anteriores (Delphi 2007 y anteriores).
+
+Es importante señalar que en las versiones más recientes de Delphi, XE en delante, el tipo `String` es sinónimo de `UnicodeString` el cual por default es UTF-16. Así que si tienes el siguiente código, no funcionará:
+
+```
+var
+   cadenaOriginal : RawByteString;
+begin
+   cadenaOriginal := '||3.3|A|123|2017-04-26T09:31:14|01|20001000000200001428|Credito...';
+```
+
+El valor de `cadenaOriginal` no será válido puesto que es UTF-16. Para hacerlo funcionar deberás convertirlo primero en UTF8.
