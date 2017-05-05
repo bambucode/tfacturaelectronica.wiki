@@ -5,7 +5,7 @@ Una vez que el SAT publica una nueva versión de CFDI publica una serie de docum
 
 Con estos archivos podremos implementar una nueva versión de CFDI en la librería. Los pasos son los siguientes:
 
-# 1. Genererar las clases que hagan referencia a la estructura del nuevo XML
+### 1. Genererar las clases que hagan referencia a la estructura del nuevo XML
 Haciendo uso de la herramienta XML Data Binding de Delphi, creamos las clases necesarias para poder llenar el XML directamente desde una instancia de Delphi, para ello creamos la clase de la siguiente manera:
 
 1. Ingresamos a `File...`, `New...`, `XML Data Binding`
