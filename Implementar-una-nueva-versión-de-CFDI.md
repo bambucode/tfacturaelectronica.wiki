@@ -21,7 +21,7 @@ Para facilitar el uso de diferentes versiones de CFD/I en la librería deberás 
 2. Toda referencia auto-generada por Delphi que sea `IXMLComprobante` deberá cambiarse por `IComprobanteFiscal%Version%` por ejemplo, en lugar de llamarse `IXMLComprobante_Emisor`, deberá llamarse `IComprobanteFiscalV33_Emisor` (Ejemplo).
 3. Cambiar los nombres de las clases que implementan las interfaces por los nombres de la convención, por ejemplo, cambiar `TXMLComprobante` por `TComprobanteFiscalV33`. (Nótese la T del principio) (Ejemplo).
 4. Cambiar los nombres de los métodos auto generados de creación y lectura de comprobantes, por ejemplo `GetComprobante` por `GetComprobanteFiscal%Version%.`, `NewComprobante` por `NewComprobanteFiscalV33` y `LoadComprobante` por `LoadComprobanteFiscalV33` (Ejemplo)
-5. Implementar método `establecerAtributosDeCFDI` con la siguiente implementación:
+5. Implementar método `establecerAtributosDeCFDI` con la siguiente implementación (Ejemplo):
 
 ```pascal
 procedure establecerAtributosDeCFDI(comprobante: IComprobanteFiscalV33);
@@ -33,3 +33,5 @@ end;
 ```
 
 **NOTA**: Verificar llenar los valores correctos de `schemaLocation`, `Version`, etc. según la version del CFDI que se esté implementado.
+
+6. Mandar llamar metodo `establecerAtributosDeCFDI` en el método `AfterConstruction` para que se llenen las propiedades de forma correspondiente (Ejemplo).
