@@ -14,3 +14,10 @@ Haciendo uso de la herramienta XML Data Binding de Delphi, creamos las clases ne
 
 * `IXMLComprobante`, cambiar por `IXMLComprobanteV33` para distinguir las versiones a nivel código.
 * Todas las clases que comiencen con `IXMLComprobante` renombrarlas para que comiencen igual que el punto anterior, por ejemplo `IXMLComprobante_Emisor` por `IXMLComprobanteV33_Emisor`
+
+
+### Verificar convenciones
+Para facilitar el uso de diferentes versiones de CFD/I en la librería deberás corroborar que la nueva clase que acabes de generar siga las siguientes convenciones:
+
+* La interfase del comprobante debe llamarse `IComprobanteFiscal%Version%`, por ejemplo `IComprobanteFiscalV33`
+* Toda referencia auto-generada por Delphi que sea `IXMLComprobante` deberá cambiarse por `IComprobanteFiscal%Version%` por ejemplo, en lugar de llamarse `IXMLComprobante_Emisor`, deberá llamarse `IComprobanteFiscalV33_Emisor`.
