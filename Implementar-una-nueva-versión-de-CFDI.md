@@ -36,3 +36,5 @@ end;
 
 6. Mandar llamar metodo `establecerAtributosDeCFDI` en el método `AfterConstruction` para que se llenen las propiedades de forma correspondiente (Ejemplo).
 7. Cambiar interface "padre" del comprobante por `IComprobanteFiscal` (Ejemplo).
+8. Incluir el Namespace de `cfdi:` en las rutinas de lectura/creación del CFDI (Ejemplo)
+9. Incluir el Namespace de `cfdi:` en las rutinas de creaciones de nodos hijo (ItemTags) (Ejemplo)
