@@ -21,17 +21,15 @@ Para facilitar el uso de diferentes versiones de CFD/I en la librería deberás 
 2. Toda referencia auto-generada por Delphi que sea `IXMLComprobante` deberá cambiarse por `IComprobanteFiscal%Version%` por ejemplo, en lugar de llamarse `IXMLComprobante_Emisor`, deberá llamarse `IComprobanteFiscalV33_Emisor` (Ejemplo).
 3. Cambiar los nombres de las clases que implementan las interfaces por los nombres de la convención, por ejemplo, cambiar `TXMLComprobante` por `TComprobanteFiscalV33`. (Nótese la T del principio) (Ejemplo).
 4. Cambiar los nombres de los métodos auto generados de creación y lectura de comprobantes, por ejemplo `GetComprobante` por `GetComprobanteFiscal%Version%.`, `NewComprobante` por `NewComprobanteFiscalV33` y `LoadComprobante` por `LoadComprobanteFiscalV33` (Ejemplo)
-5. Cambiar implementación de método `GetComprobanteFiscal%Version%` para reflejar namespace y schema, cambiando la definición actual:
+5. Implementar método `establecerAtributosDeCFDI` con la siguiente implementación:
 
 ```pascal
-Result := Doc.GetDocBinding('Comprobante', TComprobanteFiscalV33, TargetNamespace) as IComprobanteFiscalV33;
+procedure establecerAtributosDeCFDI(comprobante: IComprobanteFiscalV33);
+begin
+  comprobante.SetAttribute('xmlns:xsi', 'http://www.w3.org/2001/XMLSchema-instance');
+  comprobante.SetAttribute('xsi:schemaLocation', 'http://www.sat.gob.mx/cfd/3 http://www.sat.gob.mx/sitio_internet/cfd/3/cfdv33.xsd');
+  comprobante.Version := '3.3';
+end;
 ```
 
-por la siguiente:
-
-```pascal
-Result := Doc.GetDocBinding('cfdi:Comprobante', TComprobanteFiscalV33, TargetNamespace) as IComprobanteFiscalV33;
-Result.SetAttribute('xmlns:xsi', 'http://www.w3.org/2001/XMLSchema-instance');
-Result.SetAttribute('xsi:schemaLocation','http://www.sat.gob.mx/cfd/3 http://www.sat.gob.mx/sitio_internet/cfd/3/cfdv33.xsd');
-```
-
+**NOTA**: Verificar llenar los valores correctos de `schemaLocation`, `Version`, etc. según la version del CFDI que se esté implementado.
