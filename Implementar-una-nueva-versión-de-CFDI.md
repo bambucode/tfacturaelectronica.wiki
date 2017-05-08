@@ -10,14 +10,28 @@ Haciendo uso de la herramienta XML Data Binding de Delphi, creamos las clases ne
 
 1. Ingresamos a `File...`, `New...`, `XML Data Binding`
 2. Ingresamos como parámetro la definición del XSD (Ejemplo: cfdv33.xsd)
-3. Modificamos los nombres auto-generados por Delphi para seguir la siguiente convención:
-
-* `IXMLComprobante`, cambiar por `IXMLComprobanteV33` para distinguir las versiones a nivel código.
-* Todas las clases que comiencen con `IXMLComprobante` renombrarlas para que comiencen igual que el punto anterior, por ejemplo `IXMLComprobante_Emisor` por `IXMLComprobanteV33_Emisor`
+3. Modificamos la clases, métodos y nombres auto generados por las convenciones indicadas más abajo.
+4. Guardamos el archivo recién generado en el subdirectorio `Versiones\` del proyecto con su respectivo nombre y convención: `Facturacion.Comprobante%Version%.pas`, por ejemplo: `Facturacion.ComprobanteV33.pas`.
 
 
 ### Verificar convenciones
 Para facilitar el uso de diferentes versiones de CFD/I en la librería deberás corroborar que la nueva clase que acabes de generar siga las siguientes convenciones:
 
-* La interfase del comprobante debe llamarse `IComprobanteFiscal%Version%`, por ejemplo `IComprobanteFiscalV33`
-* Toda referencia auto-generada por Delphi que sea `IXMLComprobante` deberá cambiarse por `IComprobanteFiscal%Version%` por ejemplo, en lugar de llamarse `IXMLComprobante_Emisor`, deberá llamarse `IComprobanteFiscalV33_Emisor`.
+1. La interfase del comprobante debe llamarse `IComprobanteFiscal%Version%`, por ejemplo `IComprobanteFiscalV33`
+2. Toda referencia auto-generada por Delphi que sea `IXMLComprobante` deberá cambiarse por `IComprobanteFiscal%Version%` por ejemplo, en lugar de llamarse `IXMLComprobante_Emisor`, deberá llamarse `IComprobanteFiscalV33_Emisor` (Ejemplo).
+3. Cambiar los nombres de las clases que implementan las interfaces por los nombres de la convención, por ejemplo, cambiar `TXMLComprobante` por `TComprobanteFiscalV33`. (Nótese la T del principio) (Ejemplo).
+4. Cambiar los nombres de los métodos auto generados de creación y lectura de comprobantes, por ejemplo `GetComprobante` por `GetComprobanteFiscal%Version%.`, `NewComprobante` por `NewComprobanteFiscalV33` y `LoadComprobante` por `LoadComprobanteFiscalV33` (Ejemplo)
+5. Cambiar implementación de método `GetComprobanteFiscal%Version%` para reflejar namespace y schema, cambiando la definición actual:
+
+```pascal
+Result := Doc.GetDocBinding('Comprobante', TComprobanteFiscalV33, TargetNamespace) as IComprobanteFiscalV33;
+```
+
+por la siguiente:
+
+```pascal
+Result := Doc.GetDocBinding('cfdi:Comprobante', TComprobanteFiscalV33, TargetNamespace) as IComprobanteFiscalV33;
+Result.SetAttribute('xmlns:xsi', 'http://www.w3.org/2001/XMLSchema-instance');
+Result.SetAttribute('xsi:schemaLocation','http://www.sat.gob.mx/cfd/3 http://www.sat.gob.mx/sitio_internet/cfd/3/cfdv33.xsd');
+```
+
