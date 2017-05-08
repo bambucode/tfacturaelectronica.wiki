@@ -35,3 +35,4 @@ end;
 **NOTA**: Verificar llenar los valores correctos de `schemaLocation`, `Version`, etc. según la version del CFDI que se esté implementado.
 
 6. Mandar llamar metodo `establecerAtributosDeCFDI` en el método `AfterConstruction` para que se llenen las propiedades de forma correspondiente (Ejemplo).
+7. Cambiar interface "padre" del comprobante por `IComprobanteFiscal` (Ejemplo).
