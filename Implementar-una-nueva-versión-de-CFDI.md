@@ -14,7 +14,8 @@ Haciendo uso de la herramienta XML Data Binding de Delphi, creamos las clases ne
 4. Guardamos el archivo recién generado en el subdirectorio `Versiones\` del proyecto con su respectivo nombre y convención: `Facturacion.Comprobante%Version%.pas`, por ejemplo: `Facturacion.ComprobanteV33.pas`.
 
 
-### Verificar convenciones
+### Implementar convenciones esperadas por la librería
+
 Para facilitar el uso de diferentes versiones de CFD/I en la librería deberás corroborar que la nueva clase que acabes de generar siga las siguientes convenciones:
 
 1. La interfase del comprobante debe llamarse `IComprobanteFiscal%Version%`, por ejemplo `IComprobanteFiscalV33`
@@ -38,3 +39,4 @@ end;
 7. Cambiar interface "padre" del comprobante por `IComprobanteFiscal` (Ejemplo).
 8. Incluir el Namespace de `cfdi:` en las rutinas de lectura/creación del CFDI (Ejemplo)
 9. Incluir el Namespace de `cfdi:` en las rutinas de creaciones de nodos hijo (ItemTags) (Ejemplo)
+10. Implementar el método `AsignarTimbre` el cual deberá anexar el nodo XML del TimbreFiscalDigital al comprobante (Ejemplo).
