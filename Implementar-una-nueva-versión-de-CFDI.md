@@ -12,6 +12,8 @@ Haciendo uso de la herramienta XML Data Binding de Delphi, creamos las clases ne
 2. Ingresamos como parámetro la definición del XSD (Ejemplo: cfdv33.xsd)
 3. Guardamos el archivo recién generado en el subdirectorio `Versiones\` del proyecto con su respectivo nombre y convención: `Facturacion.Comprobante%Version%.pas`, por ejemplo: `Facturacion.ComprobanteV33.pas`. ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/82/commits/dabaf6443c174da07501e2275a517eb77409be8e))
 
+![](https://github.com/bambucode/tfacturaelectronica/blob/master/docs/data_binding_cfdi33.png)
+
 
 ### Implementar convenciones esperadas por la librería
 
