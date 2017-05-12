@@ -2,11 +2,11 @@ A partir de la version 2.0 de la librería, la cual se rediseño para manejar ex
 
 * **[IComprobanteFiscal](https://github.com/bambucode/tfacturaelectronica/blob/master/Facturacion.Comprobante.pas)** : La interfase base que implementa las propiedades y métodos comunes para todos los comprobantes independientemente de su versión. 
     * [IComprobanteFiscalV33](https://github.com/bambucode/tfacturaelectronica/blob/master/Versiones/Facturacion.ComprobanteV33.pas) : Implementación específica de CFDI v3.3 importada usando el XML Data Binding de Delphi usando el archivo CFD33.xsd
-* IGeneradorCadenaOriginal
+* [IGeneradorCadenaOriginal](https://github.com/bambucode/tfacturaelectronica/blob/master/Facturacion.GeneradorCadenaOriginal.pas) : Definición de la interfase que debe seguir cada implementación según su versión.
     * [IGeneradorCadenaOriginalV33](https://github.com/bambucode/tfacturaelectronica/blob/master/Versiones/Facturacion.GeneradorCadenaOrignalV33.pas) : Implementación específica para generar la cadena original de CFDI 3.3 usando el archivo XSLT de transformación.
-* IGeneradorSello
+* [IGeneradorSello](https://github.com/bambucode/tfacturaelectronica/blob/master/Facturacion.GeneradorSello.pas) Definición de la interfase que debe seguir cada implementación del generador de sello según su versión.
     * [IGeneradorSelloV33](https://github.com/bambucode/tfacturaelectronica/blob/master/Versiones/Facturacion.GeneradorSelloV33.pas) : Clase específica para realizar el sello de la cadena original para CFDI 3.3
-* IProveedorAutorizadoCertificacion
+* [IProveedorAutorizadoCertificacion](https://github.com/bambucode/tfacturaelectronica/blob/master/Facturacion.ProveedorAutorizadoCertificacion.pas) : Definición de interfase que debe seguir cualquier implementación de un PAC.
 
 ### ¿Cómo implementar el timbrado con un nuevo PAC?
 Solo debes crear una nueva clase que implemente la interface `IProveedorAutorizadoDeCertificacion` e implementar los métodos solicitados por la misma, por ejemplo:
