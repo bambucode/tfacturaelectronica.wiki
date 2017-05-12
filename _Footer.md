@@ -1,0 +1,1 @@
+Todos los derechos reservados. [Bambu Code SA de CV](http://www.bambucode.com), patrocinado por [eleventa punto de venta](https://www.eleventa.com) 
