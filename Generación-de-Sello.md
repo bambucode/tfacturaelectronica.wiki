@@ -7,11 +7,11 @@ Los pasos para generar el "Sello" de un CFDI son los siguientes:
 ## Solución de problemas
 
 ### 1. Verificar que la Cadena Original sea la correcta
-Debido a que comenzamos con la Cadena Original, es importante verificar que esta cadena sea la correcta. Para ello podemos usar una herramienta externa la cual sepamos con certeza que genera la Cadena Original de forma válida. Por ejemplo podemos usar un CFDI ejemplo previamente sellado y timbrado y procesarlo a través de la herramienta ValidaCFD para obtener la Cadena Original como se muestra en la figura:
+Debido a que comenzamos con la Cadena Original, es importante verificar que esta cadena sea la correcta. Para ello podemos usar una herramienta externa la cual sepamos con certeza que genera la Cadena Original de forma válida. Por ejemplo podemos usar un CFDI ejemplo previamente sellado y timbrado y procesarlo a través de la herramienta [ValidaCFD](http://www.validacfd.com/validacfd/) para obtener la Cadena Original como se muestra en la figura:
 
-[IMG CADENA VALIDACFD]
+![Comparación de Cadena Original con ValidaCFD](https://github.com/bambucode/tfacturaelectronica/raw/master/docs/comparar_cadena_original_validacfd.png)
  
-Posteriormente copiamos la Cadena Original que estamos procesando nosotros y la generada por ValidaCFD y usando alguna herramienta (como Beyond Compare) corroborar que sea la misma.
+Posteriormente copiamos la Cadena Original que estamos procesando nosotros y la generada por ValidaCFD y usando alguna herramienta (como Beyond Compare) corroborar que sea la misma. Si no lo es, buscar las diferencias y corregirlas.
 
 ### 2. Corroborar que la rutina/proceso de digestión sea correcto
 Corroborar que el proceso de digestión sea el correcto:
