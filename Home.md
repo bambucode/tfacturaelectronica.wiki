@@ -4,7 +4,7 @@ Bienvenido al proyecto de código abierto de TFacturaElectronica. Este wiki est�
 
 1. [¿Que es la factura electrónica, cómo se genera?](https://github.com/bambucode/tfacturaelectronica/wiki/Resumen-para-programadores)
 2. [Cómo generar la Cadena Original](https://github.com/bambucode/tfacturaelectronica/wiki/Cadena-Original)
-3. Cómo realizar el Sello
+3. [Cómo realizar el Sello](https://github.com/bambucode/tfacturaelectronica/wiki/Generación-de-Sello)
 4. Cómo timbrar
 5. Cómo se genera el CBB (Código de Barras bidimensional)
 
