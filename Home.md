@@ -9,4 +9,4 @@ Bienvenido al proyecto de código abierto de TFacturaElectronica. Este wiki est�
 5. Cómo se genera el CBB (Código de Barras bidimensional)
 
 ### Usando la librería
-La manera más sencilla de entender el funcionamiento de la librería es a través del ejemplo incluido, solo debes abrir el proyecto de `Ejemplo\EjemploFacturaElectronica.dpr` y ejecutarlo. Al hacerlo se generará una factura XML 3.3 con información básica y se timbrará con el proveedor Ecodex en su ambiente de pruebas.
+La manera más sencilla de entender el funcionamiento de la librería es a través del ejemplo incluido, solo debes abrir el proyecto de [Ejemplo\EjemploFacturaElectronica.dpr](https://github.com/bambucode/tfacturaelectronica/blob/master/Ejemplo/EjemploFacturaElectronica.dpr) y ejecutarlo. Al hacerlo se generará una factura XML 3.3 con información básica y se timbrará con el proveedor Ecodex en su ambiente de pruebas.
