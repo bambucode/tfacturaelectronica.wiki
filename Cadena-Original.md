@@ -1,15 +1,12 @@
-La "Cadena Original" es la interpretación de la factura (en formato XML) definida por el SAT la cual consiste en convertir la factura a un texto con las siguientes características:
+La "Cadena Original" es la interpretación de una parte de la factura (en formato XML) definida por el SAT la cual consiste en convertir la factura a un texto con las siguientes características:
 
-* 1
+* Serie de atributos de la factura
+* Separados por pipes (`|`)
 
 Ejemplo de "Cadena Original":
 
 ```text
-||2.0|ABCD|2|03-05-2010T14:11:36|49|2008|INGRESO|UNA SOLA EXHIBICIÓN|
-2000.00|00.00|2320.00|PAMC660606ER9|CONTRIBUYENTE PRUEBASEIS PATERNOSEIS
- MATERNOSEIS|PRUEBA SEIS|6|6|PUEBLA CENTRO|PUEBLA|PUEBLA|PUEBLA||MÉXICO|
-72000|CAUR390312S87|ROSA MARÍA CÁLDERON URIEGAS|TOPOCHICO|52|
-JARDINES DEL VALLE|NUEVO LEÓN|MEXICO|95465|1.00|SERVICIO|01|
-ASESORIA FISCAL Y ADMINISTRATIVA|2000.00|IVA|16.00|320.00||
+||3.3|A|487248521|2017-05-12T10:36:51|01|20001000000300022817|Credito a 30 dias|100.00|0.00|MXN|1.00|116.00|I|PUE|76030|VOC990129I26|RADIOGRAFIAS INDUSTRIALES DEL CENTRO AC|601|MTI0806042N7|Juan & José & 'Niño' & "Niña"|G01|52161529|1|1|EA|PZA|Concepto No 1|100.00|100.00|0.00|16.00||
 ```
-Fuente del ejemplo: http://www.sat.gob.mx/sitio_internet/e_sat/comprobantes_fiscales/15_6522.html
+
+El procedimiento exacto para su generación se describe a detalle en el [Anexo 20 del SAT](http://www.sat.gob.mx/informacion_fiscal/factura_electronica/Documents/Gu%C3%ADaAnexo20.pdf).
