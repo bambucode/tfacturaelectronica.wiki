@@ -1,4 +1,4 @@
-Una vez que el SAT publica una nueva versión de CFDI publica una serie de documentos útiles a nivel programación, principalmente:
+Una vez que el SAT publica una nueva versión de CFDI publica una serie de documentos útiles a nivel programación ([Anexo 20](http://www.sat.gob.mx/informacion_fiscal/factura_electronica/Paginas/Anexo_20_version3.3.aspx)), principalmente:
 
 * Estructura del CFDI a través de un archivo XML Schema Definition (archivo XSD)
 * Archivos de transformación XSLT
