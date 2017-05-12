@@ -9,3 +9,5 @@ Para ello necesitarás anexar como recurso a tu aplicación el archivo específi
 1. Para hacerlo es muy sencillo, ingresa al menú `Project` de tu aplicación, luego haz clic en `Resources and Images...`
 2. En el dialogo que aparece, haz clic en el botón `Add..` y ubica el archivo XSLT a anexar.
 3. En el campo `Resource Identifier` especifica la cadena según la versión que corresponda y en el campo `Resource type` especifica el valor `RCDATA`. Ejemplo para la versión 3.3:
+
+![](https://github.com/bambucode/tfacturaelectronica/blob/master/docs/creando_recurso_cadena_original.png)
