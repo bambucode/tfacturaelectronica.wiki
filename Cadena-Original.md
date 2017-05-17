@@ -14,4 +14,4 @@ El procedimiento exacto para su generación se describe a detalle en el [Anexo 2
 ### Solución de problemas
 En caso de algún problema con la generación de la cadena original se debe consultar el XSLT de generación de la cadena original que corresponda a la versión del CFDI.
 
-Adicionalmente se puede consultar (ésta pagina)[http://solucionfactible.com/sfic/capitulos/timbrado/sello.jsp] para comparar los resultados propios con los de dicha página para encontrar diferencias.
+Adicionalmente se puede consultar [ésta pagina](http://solucionfactible.com/sfic/capitulos/timbrado/sello.jsp) para comparar los resultados propios con los de dicha página para encontrar diferencias.
