@@ -11,7 +11,7 @@ Debido a que comenzamos con la Cadena Original, es importante verificar que esta
 
 ![Comparación de Cadena Original con ValidaCFD](https://github.com/bambucode/tfacturaelectronica/raw/master/docs/comparar_cadena_original_validacfd.png)
 
-Adicionalmente podemos usar (ésta pagina de Solución Factible)[http://solucionfactible.com/sfic/capitulos/timbrado/sello.jsp] para comparar los resultados propios con los de dicha página para encontrar diferencias.
+Adicionalmente podemos usar [ésta pagina de Solución Factible](http://solucionfactible.com/sfic/capitulos/timbrado/cadena_original.jsp#herramientaCO) para comparar los resultados propios con los de dicha página para encontrar diferencias.
  
 Posteriormente copiamos la Cadena Original que estamos procesando nosotros y la generada por ValidaCFD y usando alguna herramienta (como Beyond Compare) corroborar que sea la misma. Si no lo es, buscar las diferencias y corregirlas.
 
