@@ -74,3 +74,10 @@ property TimbreFiscalDigital: ITimbreFiscalDigitalV33 read GetTimbreFiscalDigita
 6. Agregar el registro del TimbreFiscalDigital como "hijo" del nodo complemento ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/90/commits/8b3e744f7113c5112169cdc650350b4ba941aafc))
 7. Agregar la funcionalidad para los métodos Set y Get del TimbreFiscalDigital ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/90/commits/bebc189d48058afa582e65f20e611a4f21eae26d))
 8. Implementar el método `AsignarTimbre` el cual deberá anexar el nodo XML del TimbreFiscalDigital al comprobante ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/82/commits/8b9d7e7b831b1b4b9be31ef0da544f644aba5aa7), [Ejemplo 2](https://github.com/bambucode/tfacturaelectronica/pull/88/commits/1e39b1ef1be08ec6e7d79d8fa7b26d9b6ca886f2#diff-7e54236f4717a262da10c88526d55119R987)).
+
+### 3. Genererar las clases auxiliares
+El paso final consiste en crear las instancias correspondientes para generar la Cadena Original, el Sello y el Código de Barras Bi dimensional de acuerdo a la versión. El proceso de generación es muy sencillo, puedes ver cómo se generaron las diferentes clases para la versión 3.2:
+
+* [Crear clase TGeneradorDeCadenaOriginal](https://github.com/bambucode/tfacturaelectronica/pull/90/commits/34ac761b1b2f00e74a4b4d2aba5564910a005d24)
+* [Crear clase TGeneradorDeSellos](https://github.com/bambucode/tfacturaelectronica/pull/90/commits/9e0f1670d4a0eee16744e368b0e395ef1f0fd25c)
+* [Crear clase TGeneradorCBB](https://github.com/bambucode/tfacturaelectronica/pull/90/commits/507095051645073e74d28ff27ad1e3ded1bb7044)
