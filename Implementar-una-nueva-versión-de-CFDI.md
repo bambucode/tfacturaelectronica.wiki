@@ -71,6 +71,6 @@ procedure SetTimbreFiscalDigital(const Value: ITimbreFiscalDigitalV33);
 property TimbreFiscalDigital: ITimbreFiscalDigitalV33 read GetTimbreFiscalDigital write SetTimbreFiscalDigital;
 ```
 
-6. Agregar el registro del TimbreFiscalDigital como "hijo" del nodo complemento ([Ejemplo](http://test.com))
-7. Agregar la funcionalidad para los métodos Set y Get del TimbreFiscalDigital ([Ejemplo](http://test.com))
+6. Agregar el registro del TimbreFiscalDigital como "hijo" del nodo complemento ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/90/commits/8b3e744f7113c5112169cdc650350b4ba941aafc))
+7. Agregar la funcionalidad para los métodos Set y Get del TimbreFiscalDigital ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/90/commits/bebc189d48058afa582e65f20e611a4f21eae26d))
 8. Implementar el método `AsignarTimbre` el cual deberá anexar el nodo XML del TimbreFiscalDigital al comprobante ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/82/commits/8b9d7e7b831b1b4b9be31ef0da544f644aba5aa7), [Ejemplo 2](https://github.com/bambucode/tfacturaelectronica/pull/88/commits/1e39b1ef1be08ec6e7d79d8fa7b26d9b6ca886f2#diff-7e54236f4717a262da10c88526d55119R987)).
