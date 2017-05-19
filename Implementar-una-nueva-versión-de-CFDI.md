@@ -14,8 +14,7 @@ Haciendo uso de la herramienta XML Data Binding de Delphi, creamos las clases ne
 
 ![](https://github.com/bambucode/tfacturaelectronica/blob/master/docs/data_binding_cfdi33.png)
 
-
-### Implementar convenciones esperadas por la librería
+#### Implementar convenciones esperadas por la librería
 
 Para facilitar el uso de diferentes versiones de CFD/I en la librería deberás corroborar que la nueva clase que acabes de generar siga las siguientes convenciones:
 
@@ -56,4 +55,22 @@ end;
 7. Cambiar interface "padre" del comprobante por `IComprobanteFiscal` ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/82/commits/6642ec1635ddc0b37677c1cfde7035f15638f53e)).
 8. Incluir el Namespace de `cfdi:` en las rutinas de lectura/creación del CFDI ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/82/commits/c2dc6056df6c0bb4fe4edfc687a2647000f0ada0))
 9. Incluir el Namespace de `cfdi:` en las rutinas de creaciones de nodos hijo (ItemTags) ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/82/commits/c5a6a45f5fc383227f0e041fbf0267184da17252))
-10. Implementar el método `AsignarTimbre` el cual deberá anexar el nodo XML del TimbreFiscalDigital al comprobante ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/82/commits/8b9d7e7b831b1b4b9be31ef0da544f644aba5aa7), [Ejemplo 2](https://github.com/bambucode/tfacturaelectronica/pull/88/commits/1e39b1ef1be08ec6e7d79d8fa7b26d9b6ca886f2#diff-7e54236f4717a262da10c88526d55119R987)).
+
+### 2. Genererar clase para manejo del Timbre Fiscal Digital
+Al igual que se hizo para el XML del Comprobante, haremos una clase usando el XML Data Binding Wizard de Delphi leyendo el archivo XSD que corresponda al Timbre Fiscal Digital, por ejemplo `TimbreFiscalDigitalv11.xsd` para la versión 3.3. Los pasos son los siguientes:
+
+1. Crear la clase usando el XML Data Binding Wizard con el XSD correspondiente del Timbre Fiscal Digital. ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/88/commits/bcc45f10ba202e4d725a7397869d9f7c1e616f4a)) 
+2. Cambiar los nombres auto-generados para seguir la convención, por ejemplo `IXMLTimbreFiscalDigital` por `ITimbreFiscalDigitalV32` ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/88/commits/b0d33e5e11a9378ead808997ee4c26667b2d0a79))
+3. Cambiar los nombres de los métodos de creación y lectura del timbre para incluir la versión, por ejemplo `GetTimbreFiscalDigital` por `GetTimbreFiscalDigitalV33` ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/88/commits/b0d33e5e11a9378ead808997ee4c26667b2d0a79)) 
+4. Incluir el Namespace de `tfd` en los métodos de creación y lectura del XML del timbre ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/88/commits/6bd147b5c6c52a46f1b71dabc5f739fca1545433))
+5. Editar la interfase y clase correspondiente al nodo `Complemento` y agregar los métodos para la lectura del TimbreFiscal. ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/88/commits/1e39b1ef1be08ec6e7d79d8fa7b26d9b6ca886f2)):
+
+```pascal
+function GetTimbreFiscalDigital: ITimbreFiscalDigitalV33;
+procedure SetTimbreFiscalDigital(const Value: ITimbreFiscalDigitalV33);
+property TimbreFiscalDigital: ITimbreFiscalDigitalV33 read GetTimbreFiscalDigital write SetTimbreFiscalDigital;
+```
+
+6. Agregar el registro del TimbreFiscalDigital como "hijo" del nodo complemento ([Ejemplo](http://test.com))
+7. Agregar la funcionalidad para los métodos Set y Get del TimbreFiscalDigital ([Ejemplo](http://test.com))
+8. Implementar el método `AsignarTimbre` el cual deberá anexar el nodo XML del TimbreFiscalDigital al comprobante ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/82/commits/8b9d7e7b831b1b4b9be31ef0da544f644aba5aa7), [Ejemplo 2](https://github.com/bambucode/tfacturaelectronica/pull/88/commits/1e39b1ef1be08ec6e7d79d8fa7b26d9b6ca886f2#diff-7e54236f4717a262da10c88526d55119R987)).
