@@ -5,7 +5,7 @@ Una vez que el SAT publica una nueva versión de CFDI publica una serie de docum
 
 Con estos archivos podremos implementar una nueva versión de CFDI en la librería. Los pasos son los siguientes:
 
-### 1. Genererar las clases que hagan referencia a la estructura del nuevo XML
+### 1. Generar las clases que hagan referencia a la estructura del nuevo XML
 Haciendo uso de la herramienta XML Data Binding de Delphi, creamos las clases necesarias para poder llenar el XML directamente desde una instancia de Delphi, para ello creamos la clase de la siguiente manera:
 
 1. Ingresamos a `File...`, `New...`, `XML Data Binding`
@@ -56,7 +56,7 @@ end;
 8. Incluir el Namespace de `cfdi:` en las rutinas de lectura/creación del CFDI ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/82/commits/c2dc6056df6c0bb4fe4edfc687a2647000f0ada0))
 9. Incluir el Namespace de `cfdi:` en las rutinas de creaciones de nodos hijo (ItemTags) ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/82/commits/c5a6a45f5fc383227f0e041fbf0267184da17252))
 
-### 2. Genererar clase para manejo del Timbre Fiscal Digital
+### 2. Generar clase para manejo del Timbre Fiscal Digital
 Al igual que se hizo para el XML del Comprobante, haremos una clase usando el XML Data Binding Wizard de Delphi leyendo el archivo XSD que corresponda al Timbre Fiscal Digital, por ejemplo `TimbreFiscalDigitalv11.xsd` para la versión 3.3. Los pasos son los siguientes:
 
 1. Crear la clase usando el XML Data Binding Wizard con el XSD correspondiente del Timbre Fiscal Digital. ([Ejemplo](https://github.com/bambucode/tfacturaelectronica/pull/88/commits/bcc45f10ba202e4d725a7397869d9f7c1e616f4a)) 
